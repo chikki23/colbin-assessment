@@ -1,0 +1,12 @@
+# General
+.DS_Store
+*.log
+node_modules
+
+# Backend
+backend/.env
+backend/dist
+backend/.prisma
+
+# Frontend
+frontend/dist
